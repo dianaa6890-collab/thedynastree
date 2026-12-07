@@ -24,7 +24,7 @@ addLayer("c", {
 
 
 	type: "normal",
-	exponent: 0.5,
+	exponent: 125.47,
 
 	gainMult() {
 		let mul = new Decimal(1)
